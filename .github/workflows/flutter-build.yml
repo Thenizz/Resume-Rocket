@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Find Flutter project root (directory containing pubspec.yaml)
+      # Find Flutter project directory
       - name: Find Flutter project directory
         id: flutter-dir
         run: |
